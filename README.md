@@ -1,3 +1,5 @@
+<img src="assets/Tiny-Compiler-cover-clean-modified.png" alt="Tiny Compiler cover" width="100%" />
+
 # Tiny Compiler
 
 This project is a fully functional compiler for the TINY programming language, which is a language that supports basic arithmetic, boolean, and control flow operations. The compiler can scan, parse, and run code written in the TINY language.
@@ -88,7 +90,7 @@ The code generator takes the path of a source code file written in the TINY lang
 
 ## Installation and Usage
 
-To install and run the Tiny Compiler, you need to have C++ installed on your system. You can download C++ from [here].
+To install and run the Tiny Compiler, you need to have C++ installed on your system.
 
 To install the Tiny Compiler, you can clone this repository or download it as a zip file. To clone the repository, run the following command in your terminal:
 ```
@@ -216,6 +218,15 @@ val: 13
 ```
 
 
-## License
+## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Distributed under the **MIT License**. See [`LICENSE.md`](LICENSE.md) for details.
+
+---
+
+<div align="center">
+  <sub>Built by <a href="https://github.com/KhaledAshrafH">Khaled Ashraf</a> &nbsp;·&nbsp; <a href="https://khaledashraf.vercel.app/en">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/5aleda4rf">LinkedIn</a></sub>
+  <br />
+  <sub>If you find this project useful, consider giving it a ⭐</sub>
+</div>
+
